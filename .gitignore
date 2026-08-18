@@ -9,4 +9,4 @@ env/
 *.joblib
 *.csv
 *.xlsx
-.vscode/
+.vscode/git status
