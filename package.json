@@ -10,16 +10,23 @@
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "express": "^4.19.2",
-    "express-rate-limit": "^7.3.1",
-    "jsonwebtoken": "^9.0.2"
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "express-rate-limit": "^7.5.1",
+    "jsonwebtoken": "^9.0.3",
+    "node-fetch": "^3.3.2"
   },
   "devDependencies": {
     "nodemon": "^3.1.0"
   },
-  "keywords": ["agriculture", "machine-learning", "crop-yield", "decision-tree", "nodejs"],
+  "keywords": [
+    "agriculture",
+    "machine-learning",
+    "crop-yield",
+    "decision-tree",
+    "nodejs"
+  ],
   "author": "AgriPredict",
   "license": "MIT",
   "engines": {
